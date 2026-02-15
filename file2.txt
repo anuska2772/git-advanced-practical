@@ -1,1 +1,2 @@
 Initial content of file 2
+Modified Content
